@@ -1,7 +1,7 @@
 https://github.com/openvrmc/OpenVR-MotionCompensation/wiki/Source-Project-Setup
 
 ## build setup
-1. you need to install Boost: follow original wiki on the top.
+1. you need to install Boost: follow original wiki on the top. This takes a lot of time: so do below as it's installing.
 2. also need to install [nlohman json](https://github.com/nlohmann/json/releases/tag/v3.9.1), put that in `third-party` folder.
 3. open main .sln file, and build project `lib_vrmotioncompensation`. This should be done only once.
  - you need to setup include directories to boost / openvr / nlohman-json, link library for boost.
